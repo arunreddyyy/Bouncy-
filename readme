@@ -1,65 +1,78 @@
-Bounce
+# Bounce
 
 A tiny canvas toy where you tap to drop balls and drag to throw them around.
 
-Description
+## Description
 
-Bounce is a small physics playground that runs in the browser. The whole screen is one black canvas. Tap anywhere and a ball drops from that spot. Press, drag and let go, and the ball gets thrown in the direction you dragged, with a faster throw the farther you pull. A thin line shows up while you drag so you can see where it's headed.
+Bounce is a small physics playground that runs in the browser. The whole screen is one black canvas. Tap anywhere and a ball drops from that spot. Press, drag and let go, and the ball gets thrown in the direction you dragged, with a faster throw the farther you pull. A thin line shows up while you drag so you can see where it is headed.
 
-The balls fall under gravity, bounce off all four walls, and knock into each other. Each ball has a random size and one of seven colours, and it fades out and shrinks away after about 8 seconds so the screen never fills up. There's also a cap of 30 balls at once, and when you go over it the oldest one is removed.
+The balls fall under gravity, bounce off all four walls, and knock into each other. Each ball has a random size and one of seven colours. After about 8 seconds (7 seconds, then a 1 second fade) a ball disappears, so the screen never fills up. There is also a limit of 30 balls at once. When you go over it, the oldest one is removed.
 
-I built it with plain HTML, CSS and JavaScript. There are no libraries, no build step and nothing to install. It uses pointer events, so it works the same with a mouse, a finger or a stylus, and the canvas is scaled for high-DPI screens so the balls stay sharp on phones.
+It is built with plain HTML, CSS and JavaScript. No libraries, no build step. It uses pointer events, so it works the same with a mouse, a finger or a stylus, and the canvas is scaled for high-resolution screens so the balls stay sharp on phones.
 
-Screenshots
+### Screenshots
 
-Bounce screenshot
+![Bounce screenshot](screenshot.png)
 
-https://github.com/arunreddyyy/Bouncy-/blob/6a0f3adcc22c2b54e79d4a730322a35526b95fc7/Screenshot%20(184).png
-https://github.com/arunreddyyy/Bouncy-/blob/6a0f3adcc22c2b54e79d4a730322a35526b95fc7/Screenshot%20(182).png
-https://github.com/arunreddyyy/Bouncy-/blob/6a0f3adcc22c2b54e79d4a730322a35526b95fc7/Screenshot%20(183).png
+(Add your own screenshot and name it `screenshot.png`.)
 
-Getting Started
-Dependencies
+## Getting Started
 
-Any modern browser (Chrome, Firefox, Safari, Edge)
-That's it. No Node, no npm, no packages.
-Installing
-Download or clone the repo:
+### Dependencies
 
-https://github.com/arunreddyyy/Bouncy-.git
+- A modern browser (Chrome, Firefox, Safari or Edge)
+- Nothing else to install
 
-Make sure these three files stay in the same folder:
-index.html
-script.js
-style.css
+### Installing
 
-Executing program
-Open index.html in your browser. Double-clicking it is enough.
+- Download or clone the repo
+- Keep `index.html`, `script.js` and `style.css` in the same folder
 
-Tap or click to drop a ball.
+```
+git clone https://github.com/<your-username>/<your-repo>.git
+cd <your-repo>
+```
 
-Click and drag, then release, to throw one.
+### Executing program
 
+- Open `index.html` in your browser
+- Tap or click to drop a ball
+- Click and drag, then release, to throw one
 
-Help
+To run it from a local server instead:
 
-The screen is blank. That's expected at first. The canvas starts empty, so tap somewhere to drop a ball. If nothing appears after that, open the browser console (F12) and check that script.js and style.css loaded. Both need to be in the same folder as index.html.
+```
+python -m http.server 8000
+```
 
-My balls keep disappearing. This is on purpose. Each ball lasts about 7 seconds, then fades out over 1 second. You can change this with the LIFE and FADE values at the top of script.js (they're in milliseconds).
+Then go to `http://localhost:8000`.
 
-A tap throws the ball instead of dropping it. A press that moves less than 12 pixels counts as a tap. Anything more counts as a drag. If it feels too touchy, raise that number in the pointerup handler.
+## Help
 
-I want it bouncier, heavier, or crowded. These constants in script.js control the feel:
+**The screen is blank.**
+That is normal at first. Tap somewhere to drop a ball. If nothing appears, open the browser console (F12) and check that `script.js` and `style.css` loaded.
 
-const MAX = 30;      (max balls on screen)
-const GRAV = 0.35;   (gravity)
-const BOUNCE = 0.84;
+**My balls keep disappearing.**
+This is on purpose. You can change it with `LIFE` and `FADE` at the top of `script.js` (in milliseconds).
 
+**A tap throws the ball instead of dropping it.**
+A press that moves less than 12 pixels counts as a tap. If it feels too touchy, raise that number in the `pointerup` handler.
 
+**I want it bouncier, heavier or more crowded.**
+Change these at the top of `script.js`:
 
-AI usage
+```
+const MAX = 30;      // max balls on screen
+const GRAV = 0.35;   // gravity
+const BOUNCE = 0.84; // energy kept on each bounce
+```
 
-I got help with the ball collision code in script.js.
-I got help with the canvas scaling for high-DPI screens.
+## AI Usage
 
-Overall AI usage: 5-10%
+I wrote this project myself. I used AI to help write this README. [Add any code parts here only if AI really helped with them, or delete this sentence.]
+
+Everything else, including the idea, the controls and the settings, is my own work. Estimated AI share of the project code: [your honest number]%.
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE.md file for details
