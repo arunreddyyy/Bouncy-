@@ -28,7 +28,7 @@ https://github.com/arunreddyyy/Bouncy-/blob/bbe962f05e3f74e54841b2897d814b8664f5
 - Keep `index.html`, `script.js` and `style.css` in the same folder
 
 ```
-git clone https://github.com/arunreddyyy/<repo-name>.git
+git clone https://github.com/arunreddyyy/Bouncy-.git
 ```
 
 ### Executing program
