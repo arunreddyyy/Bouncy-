@@ -1,78 +1,64 @@
 # Bounce
 
-A tiny canvas toy where you tap to drop balls and drag to throw them around.
+A small canvas toy where you tap to drop balls and drag to throw them.
 
 ## Description
 
-Bounce is a small physics playground that runs in the browser. The whole screen is one black canvas. Tap anywhere and a ball drops from that spot. Press, drag and let go, and the ball gets thrown in the direction you dragged, with a faster throw the farther you pull. A thin line shows up while you drag so you can see where it is headed.
+I made Bounce to play with simple physics in the browser. The screen is one black canvas. Tap anywhere and a ball drops from that spot. Press, drag and let go, and the ball flies the way you dragged. The farther you drag, the faster it goes.
 
-The balls fall under gravity, bounce off all four walls, and knock into each other. Each ball has a random size and one of seven colours. After about 8 seconds (7 seconds, then a 1 second fade) a ball disappears, so the screen never fills up. There is also a limit of 30 balls at once. When you go over it, the oldest one is removed.
+The balls fall, bounce off the walls and hit each other. Each one has a random size and colour. After about 8 seconds a ball fades away, and there can only be 30 on the screen at once.
 
-It is built with plain HTML, CSS and JavaScript. No libraries, no build step. It uses pointer events, so it works the same with a mouse, a finger or a stylus, and the canvas is scaled for high-resolution screens so the balls stay sharp on phones.
+It uses plain HTML, CSS and JavaScript, so there is nothing to install. It works with a mouse or a finger.
 
 ### Screenshots
 
-![Bounce screenshot](screenshot.png)
+<img width="1366" height="768" alt="Screenshot (182)" src="Screenshot%20(182).png" />
 
-(Add your own screenshot and name it `screenshot.png`.)
+<img width="1366" height="768" alt="Screenshot (183)" src="Screenshot%20(183).png" />
+
+<img width="1366" height="768" alt="Screenshot (184)" src="Screenshot%20(184).png" />
 
 ## Getting Started
 
 ### Dependencies
 
 - A modern browser (Chrome, Firefox, Safari or Edge)
-- Nothing else to install
 
 ### Installing
 
-- Download or clone the repo
+- Download or clone this repo
 - Keep `index.html`, `script.js` and `style.css` in the same folder
 
 ```
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+https://github.com/arunreddyyy/Bouncy-.git
 ```
 
 ### Executing program
 
 - Open `index.html` in your browser
 - Tap or click to drop a ball
-- Click and drag, then release, to throw one
-
-To run it from a local server instead:
-
-```
-python -m http.server 8000
-```
-
-Then go to `http://localhost:8000`.
+- Click, drag and let go to throw one
 
 ## Help
 
 **The screen is blank.**
-That is normal at first. Tap somewhere to drop a ball. If nothing appears, open the browser console (F12) and check that `script.js` and `style.css` loaded.
+That is normal at the start. Tap somewhere to drop a ball.
 
 **My balls keep disappearing.**
-This is on purpose. You can change it with `LIFE` and `FADE` at the top of `script.js` (in milliseconds).
+That is on purpose. You can change how long they stay with `LIFE` and `FADE` at the top of `script.js`.
 
 **A tap throws the ball instead of dropping it.**
-A press that moves less than 12 pixels counts as a tap. If it feels too touchy, raise that number in the `pointerup` handler.
+A press that moves less than 12 pixels counts as a tap. Raise that number in the `pointerup` part of `script.js` if it feels too sensitive.
 
-**I want it bouncier, heavier or more crowded.**
-Change these at the top of `script.js`:
-
-```
-const MAX = 30;      // max balls on screen
-const GRAV = 0.35;   // gravity
-const BOUNCE = 0.84; // energy kept on each bounce
-```
+**I want it bouncier or more crowded.**
+Change `MAX`, `GRAV` and `BOUNCE` at the top of `script.js`.
 
 ## AI Usage
 
-I wrote this project myself. I used AI to help write this README. [Add any code parts here only if AI really helped with them, or delete this sentence.]
+I used AI to help with two parts of `script.js`: the `fit()` function (it keeps the canvas sharp on high-resolution screens) and the code that makes the balls hit and bounce off each other.
 
-Everything else, including the idea, the controls and the settings, is my own work. Estimated AI share of the project code: [your honest number]%.
+I wrote the rest myself. The estimated AI share of the project code is about 15%.
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE.md file for details
+This project is licensed under the MIT License - see the LICENSE file for details
