@@ -12,9 +12,10 @@ It uses plain HTML, CSS and JavaScript, so there is nothing to install. It works
 
 ### Screenshots
 
-https://github.com/arunreddyyy/Bouncy-/blob/bbe962f05e3f74e54841b2897d814b8664f5678c/Screenshot%20(182).png
+ <img width="1366" height="768" alt="Screenshot (182)" src="https://github.com/user-attachments/assets/c8f5ac80-e3f1-47cd-96a5-4d999979ed3c" />" 
 https://github.com/arunreddyyy/Bouncy-/blob/bbe962f05e3f74e54841b2897d814b8664f5678c/Screenshot%20(183).png
 https://github.com/arunreddyyy/Bouncy-/blob/bbe962f05e3f74e54841b2897d814b8664f5678c/Screenshot%20(184).png
+<img width="1366" height="768" alt="Screenshot (183)" src="https://github.com/arunreddyyy/Bouncy-/blob/bbe962f05e3f74e54841b2897d814b8664f5678c" />
 
 ## Getting Started
 
